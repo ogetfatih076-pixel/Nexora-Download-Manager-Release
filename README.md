@@ -8,14 +8,19 @@
 
 Resmi kurulum paketini ve tarayıcı eklentilerini GitHub Releases sayfasından indirebilirsiniz:
 
-- 🔗 **En Son Sürüm (`v1.4.0`):** [Nexora Download Manager Releases](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/latest)
-- 💿 **Windows Kurulum Paketi (`.exe`):** [`NexoraDownloadManager_Setup.exe`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/download/v1.4.0/NexoraDownloadManager_Setup.exe)
-- 🌐 **Chrome / Edge / Opera Eklentisi (`.zip`):** [`NexoraDownloadManager_Chrome_Edge_Opera_Extension.zip`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/download/v1.4.0/NexoraDownloadManager_Chrome_Edge_Opera_Extension.zip)
-- 🦊 **Mozilla Firefox Eklentisi (`.xpi`):** [`NexoraDownloadManager_Firefox.xpi`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/download/v1.4.0/NexoraDownloadManager_Firefox.xpi)
+- 🔗 **En Son Sürüm (`v1.4.1`):** [Nexora Download Manager Releases](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/latest)
+- 💿 **Windows Kurulum Paketi (`.exe`):** [`NexoraDownloadManager_Setup.exe`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/latest/download/NexoraDownloadManager_Setup.exe)
+- 🌐 **Chrome / Edge / Opera Eklentisi (`.zip`):** [`NexoraDownloadManager_Chrome_Edge_Opera_Extension.zip`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/latest/download/NexoraDownloadManager_Chrome_Edge_Opera_Extension.zip)
+- 🦊 **Mozilla Firefox Eklentisi (`.xpi`):** [`NexoraDownloadManager_Firefox.xpi`](https://github.com/ogetfatih076-pixel/Nexora-Download-Manager-Release/releases/latest/download/NexoraDownloadManager_Firefox.xpi)
 
 ---
 
-## ✨ Temel Özellikler & v1.4.0 Yenilikleri
+## ✨ Temel Özellikler & v1.4.1 Yenilikleri
+
+- **v1.4.1 Arayüz & Kurulum İyileştirmeleri:**
+  - İndirme başlatma, arama ve lisans formlarındaki `TextBox` çift dolgu (`Padding`) kaynaklı dikey metin kırpılması tamamen giderildi
+  - Kurulum paketinde mükerrer `Extension/` klasörü temizlendi ve `setup_firefox_extension.bat` güncel `NexoraDownloadManager_Firefox.xpi` ile uyumlu hale getirildi
+  - Tarayıcı eklentisi sihirbazında Chromium `Geliştirici Modu` ve Firefox kalıcılık uyarıları netleştirildi
 
 - **Modern IDM Benzeri Arayüz & Tam Gündüz/Gece Teması:**
   - `DynamicResource` tabanlı `DarkTheme` / `LightTheme` motoru ve Windows DWM başlık çubuğu uyumu
@@ -55,7 +60,7 @@ Nexora-Download-Manager/
 ├── NetIDM.Tests/               # xUnit birim ve entegrasyon testleri (dosya adı, çözümleyiciler, UTF-8 HTTP/IPC, çoklu segment indirme)
 ├── NetIDM.Extension/           # Chrome, Edge ve Opera (Manifest V3, sabit kimlik) tarayıcı eklentisi
 ├── NetIDM.Extension_Firefox/   # Mozilla Firefox (Manifest V2) tarayıcı eklentisi
-└── NetIDM_Setup.iss            # Inno Setup kurulum paketi betiği (v1.4.0)
+└── NetIDM_Setup.iss            # Inno Setup kurulum paketi betiği (v1.4.1)
 ```
 
 ---
